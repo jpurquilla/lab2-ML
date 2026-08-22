@@ -1,0 +1,54 @@
+# =====================================================
+# Entorno virtual
+# =====================================================
+.venv/
+venv/
+env/
+
+# =====================================================
+# Python
+# =====================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# =====================================================
+# CRÍTICO: la rúbrica prohíbe subir pesos de modelos
+# Los modelos se descargan automáticamente de Hugging Face
+# =====================================================
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.ckpt
+models/
+.cache/
+huggingface/
+sentence-transformers/
+
+# Índices FAISS generados (se reconstruyen ejecutando el notebook)
+*.faiss
+*.index
+*.npy
+*.pkl
+
+# =====================================================
+# Jupyter
+# =====================================================
+.ipynb_checkpoints/
+# NOTA: NO ignorar LaboratorioML.ipynb, debe entregarse EJECUTADO
+
+# =====================================================
+# Sistema operativo
+# =====================================================
+.DS_Store
+Thumbs.db
+
+# =====================================================
+# Editor
+# =====================================================
+.vscode/settings.json
+.idea/
