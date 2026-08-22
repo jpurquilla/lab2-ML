@@ -1,0 +1,9 @@
+Bloque,Exactitud,Score medio,Observación
+3. Contexto propio (10 preguntas),1.0,0.72,"10 preguntas, contexto de 296 palabras"
+4. Umbral de confianza,1.0,,umbral elegido 0.12 sobre 15 casos
+5. Mejor modelo QA,1.0,0.472,"BETO-SQuAD2 (MMG), 3 contextos"
+6. Documento completo (ventaneo interno),0.9,0.4299,documento completo entregado al pipeline
+6. Chunking con overlap,0.9,0.1957,49 fragmentos por pregunta
+7. RAG con FAISS,0.4,0.0558,"450 fragmentos indexados, K=3"
+8. Asistente UES v1 (3 reglamentos),0.583,0.1737,"722 fragmentos de longitud fija, cita correcta en 50%"
+9. Asistente UES v2 (por artículo),0.667,0.2791,"501 fragmentos por artículo, cita correcta en 83%"

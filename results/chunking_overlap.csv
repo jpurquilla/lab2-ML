@@ -1,0 +1,21 @@
+Estrategia,Fragmentos,Pregunta,Respuesta,Esperado,Score,Correcta,F1,Tiempo (s),Fragmento ganador
+Sin overlap,40,¿Cuál es la calificación mínima para aprobar el pr…,Coeficiente de Unidades de Mérito,6.0,0.0076,False,0.0,4.062,7
+Sin overlap,40,¿Cuántas etapas básicas tiene el proceso de gradua…,dos etapas básicas,dos etapas básicas,0.5666,True,1.0,3.952,17
+Sin overlap,40,¿Cuál es el producto obtenido en la Etapa I?,"Proyecto, Diseño o Plan de Investigación","Proyecto, Diseño o Plan de Investigación",0.0994,True,1.0,4.409,17
+Sin overlap,40,¿Cuál es la duración del proceso de graduación?,6 meses y un año,entre 6 meses y un año,0.1373,True,0.9091,4.035,20
+Sin overlap,40,¿Hasta cuántos participantes puede ampliarse una i…,cinco,cinco,0.1739,True,1.0,4.137,20
+Sin overlap,40,¿Cuántos ejemplares impresos debe entregar el estu…,dos ejemplares impresos,dos ejemplares impresos,0.1859,True,1.0,3.91,22
+Sin overlap,40,¿Ante quién se puede impugnar la calificación obte…,Junta Directiva,la Junta Directiva,0.0262,True,0.8,4.065,29
+Sin overlap,40,¿De quién son los derechos de autor de los trabajo…,Universidad de El Salvador,la Universidad de El Salvador,0.0693,True,0.8889,4.133,36
+Sin overlap,40,¿Cuándo entra en vigencia el presente Reglamento?,ocho días,ocho días después de su publicación en el Diario Oficial,0.1202,True,0.3333,3.952,37
+Sin overlap,40,¿Qué facultades deben presentar reglamentos especi…,Unidad Académica correspondiente,Medicina y Odontología,0.0215,False,0.0,4.07,27
+Con overlap (100),49,¿Cuál es la calificación mínima para aprobar el pr…,6.0,6.0,0.324,True,1.0,5.079,19
+Con overlap (100),49,¿Cuántas etapas básicas tiene el proceso de gradua…,dos etapas básicas,dos etapas básicas,0.4935,True,1.0,4.981,21
+Con overlap (100),49,¿Cuál es el producto obtenido en la Etapa I?,"Proyecto, Diseño o Plan de Investigación","Proyecto, Diseño o Plan de Investigación",0.0393,True,1.0,5.173,22
+Con overlap (100),49,¿Cuál es la duración del proceso de graduación?,6 meses y un año,entre 6 meses y un año,0.1373,True,0.9091,4.911,25
+Con overlap (100),49,¿Hasta cuántos participantes puede ampliarse una i…,cinco,cinco,0.1739,True,1.0,5.184,25
+Con overlap (100),49,¿Cuántos ejemplares impresos debe entregar el estu…,dos ejemplares impresos,dos ejemplares impresos,0.1486,True,1.0,5.159,28
+Con overlap (100),49,¿Ante quién se puede impugnar la calificación obte…,Junta Directiva,la Junta Directiva,0.4116,True,0.8,5.469,36
+Con overlap (100),49,¿De quién son los derechos de autor de los trabajo…,Universidad de El Salvador,la Universidad de El Salvador,0.0693,True,0.8889,5.062,45
+Con overlap (100),49,¿Cuándo entra en vigencia el presente Reglamento?,ocho días después de su publicación en el Diario Oficial,ocho días después de su publicación en el Diario Oficial,0.1374,True,1.0,4.927,46
+Con overlap (100),49,¿Qué facultades deben presentar reglamentos especi…,Administración Académica de la Universidad,Medicina y Odontología,0.0218,False,0.0,5.042,43

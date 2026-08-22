@@ -1,0 +1,69 @@
+Modelo,Contexto,Pregunta,Respuesta,Esperado,Score,Correcta,F1,Tiempo (s),Parámetros (M)
+BETO-SQuAD2 (mrm8488),Normativa UES,¿Qué es el egresado?,un estudiante o alumno de la Universidad,un estudiante o alumno de la Universidad en una situación especial,0.2653,True,0.7778,0.2247,109.3
+BETO-SQuAD2 (mrm8488),Normativa UES,¿Cuál es la duración ordinaria de la calidad de egresado?,tres años,tres años,0.391,True,1.0,0.2397,109.3
+BETO-SQuAD2 (mrm8488),Normativa UES,¿Qué coeficiente mínimo debe haber obtenido el estudiante?,Unidades de Mérito,Coeficiente de Unidades de Mérito,0.1621,True,0.75,0.2264,109.3
+BETO-SQuAD2 (mrm8488),Normativa UES,¿Qué artículo del Reglamento General de la Ley Orgánica se cita?,artículo 66,artículo 66,0.2732,True,1.0,0.2341,109.3
+BETO-SQuAD2 (mrm8488),Normativa UES,¿Quién extiende la constancia de egresado?,Administración Académica de la Facultad correspondiente,La Administración Académica de la Facultad,0.183,False,0.8333,0.2311,109.3
+BETO-SQuAD2 (mrm8488),Normativa UES,¿En cuántos días hábiles se extiende la constancia?,quince días,quince días hábiles,0.2084,True,0.8,0.2215,109.3
+BETO-SQuAD2 (mrm8488),Técnico (IA/RNA),¿Qué calcula el algoritmo de retropropagación?,el gradiente de la función de pérdida respecto a cada peso,el gradiente de la función de pérdida,0.3345,True,0.7778,0.2625,109.3
+BETO-SQuAD2 (mrm8488),Técnico (IA/RNA),¿Cuáles son las funciones de activación más utilizadas?,"sigmoide, la tangente hiperbólica y ReLU","la sigmoide, la tangente hiperbólica y ReLU",0.5526,True,0.9231,0.2788,109.3
+BETO-SQuAD2 (mrm8488),Técnico (IA/RNA),¿Cuándo ocurre el sobreajuste?,cuando el modelo memoriza el conjunto de entrenamiento,cuando el modelo memoriza el conjunto de entrenamiento,0.082,True,1.0,0.2766,109.3
+BETO-SQuAD2 (mrm8488),Técnico (IA/RNA),¿En qué año se presentó la arquitectura Transformer?,2017,2017,0.9285,True,1.0,0.2774,109.3
+BETO-SQuAD2 (mrm8488),Técnico (IA/RNA),¿Qué sustituyó el Transformer por el mecanismo de atención?,recurrencia,la recurrencia,0.1581,True,0.6667,0.2925,109.3
+BETO-SQuAD2 (mrm8488),Técnico (IA/RNA),¿Qué almacenan las bases de datos vectoriales?,representaciones densas de texto,representaciones densas de texto,0.7485,True,1.0,0.2598,109.3
+BETO-SQuAD2 (mrm8488),Wikipedia (es),¿De qué es una rama el aprendizaje profundo?,aprendizaje automático,del aprendizaje automático,0.698,True,0.8,0.2179,109.3
+BETO-SQuAD2 (mrm8488),Wikipedia (es),¿Cómo se denomina el aprendizaje profundo en inglés?,deep learning,deep learning,0.4889,True,1.0,0.2206,109.3
+BETO-SQuAD2 (mrm8488),Wikipedia (es),¿En qué se inspiran los algoritmos de aprendizaje profundo?,estructura y función del cerebro humano,la estructura y función del cerebro humano,0.513,True,0.9231,0.224,109.3
+BETO-SQuAD2 (mrm8488),Wikipedia (es),¿En qué áreas ha demostrado ser especialmente eficaz el aprendizaje profundo?,"visión artificial, el reconocimiento del habla y el procesamiento de audio y","la visión artificial, el reconocimiento del habla y el procesamiento de audio y música",0.0447,True,0.9231,0.233,109.3
+BETO-SQuAD2 (mrm8488),Wikipedia (es),¿Qué arquitecturas han logrado resultados sobresalientes?,redes neuronales convolucionales y los transformadores,las redes neuronales convolucionales y los transformadores,0.593,True,0.9231,0.2281,109.3
+BETO-SQuAD2 (MMG),Normativa UES,¿Qué es el egresado?,un estudiante o alumno de la Universidad en una situación especial,un estudiante o alumno de la Universidad en una situación especial,0.265,True,1.0,0.2368,109.3
+BETO-SQuAD2 (MMG),Normativa UES,¿Cuál es la duración ordinaria de la calidad de egresado?,tres años,tres años,0.7474,True,1.0,0.2378,109.3
+BETO-SQuAD2 (MMG),Normativa UES,¿Qué coeficiente mínimo debe haber obtenido el estudiante?,Coeficiente de Unidades de Mérito,Coeficiente de Unidades de Mérito,0.213,True,1.0,0.2263,109.3
+BETO-SQuAD2 (MMG),Normativa UES,¿Qué artículo del Reglamento General de la Ley Orgánica se cita?,artículo 66,artículo 66,0.1672,True,1.0,0.2299,109.3
+BETO-SQuAD2 (MMG),Normativa UES,¿Quién extiende la constancia de egresado?,La Administración Académica de la Facultad correspondiente,La Administración Académica de la Facultad,0.2727,True,0.9231,0.2273,109.3
+BETO-SQuAD2 (MMG),Normativa UES,¿En cuántos días hábiles se extiende la constancia?,quince días hábiles,quince días hábiles,0.2316,True,1.0,0.2201,109.3
+BETO-SQuAD2 (MMG),Técnico (IA/RNA),¿Qué calcula el algoritmo de retropropagación?,el gradiente de la función de pérdida respecto a cada peso,el gradiente de la función de pérdida,0.2792,True,0.7778,0.2637,109.3
+BETO-SQuAD2 (MMG),Técnico (IA/RNA),¿Cuáles son las funciones de activación más utilizadas?,"la sigmoide, la tangente hiperbólica y ReLU","la sigmoide, la tangente hiperbólica y ReLU",0.3241,True,1.0,0.248,109.3
+BETO-SQuAD2 (MMG),Técnico (IA/RNA),¿Cuándo ocurre el sobreajuste?,cuando el modelo memoriza el conjunto de entrenamiento y pierde capacidad de generalización,cuando el modelo memoriza el conjunto de entrenamiento,0.5264,True,0.7619,0.2524,109.3
+BETO-SQuAD2 (MMG),Técnico (IA/RNA),¿En qué año se presentó la arquitectura Transformer?,2017,2017,0.8911,True,1.0,0.2589,109.3
+BETO-SQuAD2 (MMG),Técnico (IA/RNA),¿Qué sustituyó el Transformer por el mecanismo de atención?,recurrencia,la recurrencia,0.3737,True,0.6667,0.2543,109.3
+BETO-SQuAD2 (MMG),Técnico (IA/RNA),¿Qué almacenan las bases de datos vectoriales?,representaciones densas de texto,representaciones densas de texto,0.7383,True,1.0,0.2576,109.3
+BETO-SQuAD2 (MMG),Wikipedia (es),¿De qué es una rama el aprendizaje profundo?,aprendizaje automático,del aprendizaje automático,0.6841,True,0.8,0.2261,109.3
+BETO-SQuAD2 (MMG),Wikipedia (es),¿Cómo se denomina el aprendizaje profundo en inglés?,deep learning,deep learning,0.7014,True,1.0,0.2157,109.3
+BETO-SQuAD2 (MMG),Wikipedia (es),¿En qué se inspiran los algoritmos de aprendizaje profundo?,estructura y función del cerebro humano,la estructura y función del cerebro humano,0.4324,True,0.9231,0.2129,109.3
+BETO-SQuAD2 (MMG),Wikipedia (es),¿En qué áreas ha demostrado ser especialmente eficaz el aprendizaje profundo?,"visión artificial, el reconocimiento del habla y el procesamiento de audio y música","la visión artificial, el reconocimiento del habla y el procesamiento de audio y música",0.7336,True,0.963,0.2187,109.3
+BETO-SQuAD2 (MMG),Wikipedia (es),¿Qué arquitecturas han logrado resultados sobresalientes?,redes neuronales convolucionales y los transformadores,las redes neuronales convolucionales y los transformadores,0.4436,True,0.9231,0.2143,109.3
+BETO-SQAC (MMG),Normativa UES,¿Qué es el egresado?,un estudiante o alumno de la Universidad en una situación especial,un estudiante o alumno de la Universidad en una situación especial,0.4355,True,1.0,0.2322,109.3
+BETO-SQAC (MMG),Normativa UES,¿Cuál es la duración ordinaria de la calidad de egresado?,tres años,tres años,0.9971,True,1.0,0.2231,109.3
+BETO-SQAC (MMG),Normativa UES,¿Qué coeficiente mínimo debe haber obtenido el estudiante?,Coeficiente de Unidades de Mérito (CUM,Coeficiente de Unidades de Mérito,0.7905,True,0.9091,0.224,109.3
+BETO-SQAC (MMG),Normativa UES,¿Qué artículo del Reglamento General de la Ley Orgánica se cita?,66 inciso tercero y cua rto,artículo 66,0.3204,False,0.25,0.2242,109.3
+BETO-SQAC (MMG),Normativa UES,¿Quién extiende la constancia de egresado?,La Administración Académica de la Facultad correspondiente,La Administración Académica de la Facultad,0.7899,True,0.9231,0.2216,109.3
+BETO-SQAC (MMG),Normativa UES,¿En cuántos días hábiles se extiende la constancia?,quince,quince días hábiles,0.9052,True,0.5,0.2239,109.3
+BETO-SQAC (MMG),Técnico (IA/RNA),¿Qué calcula el algoritmo de retropropagación?,el gradiente de la función de pérdida respecto a cada peso,el gradiente de la función de pérdida,0.5913,True,0.7778,0.2549,109.3
+BETO-SQAC (MMG),Técnico (IA/RNA),¿Cuáles son las funciones de activación más utilizadas?,"la sigmoide, la tangente hiperbólica y ReLU","la sigmoide, la tangente hiperbólica y ReLU",0.9918,True,1.0,0.3018,109.3
+BETO-SQAC (MMG),Técnico (IA/RNA),¿Cuándo ocurre el sobreajuste?,cuando el modelo memoriza el conjunto de entrenamiento y pierde capacidad de generalización,cuando el modelo memoriza el conjunto de entrenamiento,0.8483,True,0.7619,0.2547,109.3
+BETO-SQAC (MMG),Técnico (IA/RNA),¿En qué año se presentó la arquitectura Transformer?,2017,2017,0.968,True,1.0,0.255,109.3
+BETO-SQAC (MMG),Técnico (IA/RNA),¿Qué sustituyó el Transformer por el mecanismo de atención?,la recurrencia,la recurrencia,0.8529,True,1.0,0.2588,109.3
+BETO-SQAC (MMG),Técnico (IA/RNA),¿Qué almacenan las bases de datos vectoriales?,representaciones densas de texto,representaciones densas de texto,0.9975,True,1.0,0.2618,109.3
+BETO-SQAC (MMG),Wikipedia (es),¿De qué es una rama el aprendizaje profundo?,del aprendizaje automático,del aprendizaje automático,0.7803,True,1.0,0.2149,109.3
+BETO-SQAC (MMG),Wikipedia (es),¿Cómo se denomina el aprendizaje profundo en inglés?,deep learning,deep learning,0.9993,True,1.0,0.2178,109.3
+BETO-SQAC (MMG),Wikipedia (es),¿En qué se inspiran los algoritmos de aprendizaje profundo?,en la estructura y función del cerebro humano,la estructura y función del cerebro humano,0.6566,True,0.9333,0.2184,109.3
+BETO-SQAC (MMG),Wikipedia (es),¿En qué áreas ha demostrado ser especialmente eficaz el aprendizaje profundo?,"la visión artificial, el reconocimiento del habla y el procesamiento de audio y música","la visión artificial, el reconocimiento del habla y el procesamiento de audio y música",0.4342,True,1.0,0.2117,109.3
+BETO-SQAC (MMG),Wikipedia (es),¿Qué arquitecturas han logrado resultados sobresalientes?,las redes neuronales convolucionales y los transformadores,las redes neuronales convolucionales y los transformadores,0.971,True,1.0,0.2156,109.3
+DistilBETO-SQuAD2,Normativa UES,¿Qué es el egresado?,un estudiante o alumno de la Universidad,un estudiante o alumno de la Universidad en una situación especial,0.2392,True,0.7778,0.2338,109.3
+DistilBETO-SQuAD2,Normativa UES,¿Cuál es la duración ordinaria de la calidad de egresado?,tres años,tres años,0.72,True,1.0,0.2338,109.3
+DistilBETO-SQuAD2,Normativa UES,¿Qué coeficiente mínimo debe haber obtenido el estudiante?,Coeficiente de Unidades de Mérito (CUM),Coeficiente de Unidades de Mérito,0.367,True,0.9091,0.2524,109.3
+DistilBETO-SQuAD2,Normativa UES,¿Qué artículo del Reglamento General de la Ley Orgánica se cita?,artículo 66,artículo 66,0.0885,True,1.0,0.2343,109.3
+DistilBETO-SQuAD2,Normativa UES,¿Quién extiende la constancia de egresado?,La Administración Académica de la Facultad correspondiente,La Administración Académica de la Facultad,0.4026,True,0.9231,0.2189,109.3
+DistilBETO-SQuAD2,Normativa UES,¿En cuántos días hábiles se extiende la constancia?,quince días,quince días hábiles,0.177,True,0.8,0.2242,109.3
+DistilBETO-SQuAD2,Técnico (IA/RNA),¿Qué calcula el algoritmo de retropropagación?,el gradiente de la función de pérdida respecto a cada peso,el gradiente de la función de pérdida,0.6437,True,0.7778,0.2623,109.3
+DistilBETO-SQuAD2,Técnico (IA/RNA),¿Cuáles son las funciones de activación más utilizadas?,"sigmoide, la tangente hiperbólica y ReLU","la sigmoide, la tangente hiperbólica y ReLU",0.7273,True,0.9231,0.2674,109.3
+DistilBETO-SQuAD2,Técnico (IA/RNA),¿Cuándo ocurre el sobreajuste?,cuando el modelo memoriza el conjunto de entrenamiento,cuando el modelo memoriza el conjunto de entrenamiento,0.0025,True,1.0,0.2697,109.3
+DistilBETO-SQuAD2,Técnico (IA/RNA),¿En qué año se presentó la arquitectura Transformer?,2017,2017,0.7157,True,1.0,0.2624,109.3
+DistilBETO-SQuAD2,Técnico (IA/RNA),¿Qué sustituyó el Transformer por el mecanismo de atención?,recurrencia,la recurrencia,0.6764,True,0.6667,0.2663,109.3
+DistilBETO-SQuAD2,Técnico (IA/RNA),¿Qué almacenan las bases de datos vectoriales?,representaciones densas de texto,representaciones densas de texto,0.6892,True,1.0,0.2714,109.3
+DistilBETO-SQuAD2,Wikipedia (es),¿De qué es una rama el aprendizaje profundo?,aprendizaje automático,del aprendizaje automático,0.769,True,0.8,0.221,109.3
+DistilBETO-SQuAD2,Wikipedia (es),¿Cómo se denomina el aprendizaje profundo en inglés?,deep learning,deep learning,0.4977,True,1.0,0.23,109.3
+DistilBETO-SQuAD2,Wikipedia (es),¿En qué se inspiran los algoritmos de aprendizaje profundo?,estructura y función del cerebro humano,la estructura y función del cerebro humano,0.4335,True,0.9231,0.2365,109.3
+DistilBETO-SQuAD2,Wikipedia (es),¿En qué áreas ha demostrado ser especialmente eficaz el aprendizaje profundo?,"visión artificial, el reconocimiento del habla y el","la visión artificial, el reconocimiento del habla y el procesamiento de audio y música",0.0027,True,0.7273,0.2458,109.3
+DistilBETO-SQuAD2,Wikipedia (es),¿Qué arquitecturas han logrado resultados sobresalientes?,redes neuronales convolucionales y los transformadores,las redes neuronales convolucionales y los transformadores,0.7396,True,0.9231,0.2363,109.3

@@ -1,0 +1,13 @@
+Pregunta,Respuesta,Correcta,F1,Fuente citada,Documento correcto,Score,Similitud,Abstenido,Correcta efectiva,Tiempo (s)
+¿Cuál es la calificación mínima para aprobar el proc…,6.0,True,1.0,"Reglamento de la Gestión Académico-Administrativa, Art. 209",False,0.0743,0.7588,True,False,0.5746
+¿Cuántas etapas básicas tiene el proceso de graduaci…,dos etapas básicas,True,0.8,"Reglamento General de Procesos de Graduación, Art. 13",True,0.4935,0.7411,False,True,0.5349
+¿Cuántos ejemplares impresos debe entregar el estudi…,dos copias impresas,False,0.3333,"Reglamento de la Gestión Académico-Administrativa, Art. 212",False,0.2305,0.7392,False,False,0.5481
+¿De quién son los derechos de autor de los trabajos …,Universidad de El Salvador,True,0.8889,"Reglamento de la Gestión Académico-Administrativa, Art. 216",False,0.2206,0.6904,False,True,0.5396
+¿Cuál es la duración del proceso de graduación?,un año académico más,False,0.4,"Reglamento de la Gestión Académico-Administrativa, Art. 185",False,0.01,0.692,True,False,0.5627
+¿Cuál es el puntaje mínimo de selección en la prueba…,cincuenta puntos (50),True,0.8,"Reglamento de la Gestión Académico-Administrativa, Art. 43",True,0.0649,0.7527,True,False,0.5788
+¿Qué significa PERA?,Programa Especial de Refuerzo Académico,True,1.0,"Reglamento de la Gestión Académico-Administrativa, Art. 11",True,0.2228,0.3835,False,True,0.531
+¿En qué consiste el ingreso por excelencia académica…,becas,False,0.0,"Reglamento General de la Ley Orgánica, Art. 64",False,0.0003,0.7147,True,False,0.5391
+¿Qué ejes transversales incorpora el Reglamento de l…,"procedimientos, medidas y resoluciones aca",False,0.1333,"Reglamento General de la Ley Orgánica, Art. 64",False,0.0153,0.8206,True,False,0.547
+¿Cuáles son los órganos colegiados de nivel central …,La Asamblea General Universitaria,True,1.0,"Reglamento General de la Ley Orgánica, Art. 5",True,0.2422,0.7412,False,True,0.6021
+¿Qué abreviatura designa al Consejo Superior Univers…,Consejo Superior Universitario,False,0.0,"Reglamento General de la Ley Orgánica, Art. 10",True,0.1195,0.7827,True,False,0.5739
+¿Qué significa la abreviatura UFI?,Unidad Financiera Institucional,True,1.0,"Reglamento General de la Ley Orgánica, Art. 3",True,0.3906,0.4236,False,True,0.5973

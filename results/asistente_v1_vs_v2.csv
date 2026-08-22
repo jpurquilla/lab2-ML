@@ -1,0 +1,3 @@
+Versión,Fragmentos,Exactitud,F1 medio,Documento citado correcto,Tiempo medio (s)
+"v1: longitud fija, K=5, MiniLM",722,0.583,0.613,0.5,0.561
+"v2: por artículo, K=5, distiluse-base-mul",501,0.667,0.6616,0.833,0.687

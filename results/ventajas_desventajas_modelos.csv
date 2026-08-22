@@ -1,0 +1,5 @@
+Modelo,Ventajas,Desventajas
+BETO-SQuAD2 (mrm8488),,exactitud 94% (bajo la mediana); F1 medio 0.888; 0.244 s por consulta (lento); score medio 0.390 (bajo)
+BETO-SQuAD2 (MMG),exactitud 100% (sobre la mediana); F1 medio 0.926; 0.235 s por consulta (rápido); score medio 0.472 (alto),
+BETO-SQAC (MMG),0.236 s por consulta (rápido); score medio 0.784 (alto),exactitud 94% (bajo la mediana); F1 medio 0.886
+DistilBETO-SQuAD2,exactitud 100% (sobre la mediana); F1 medio 0.891,0.245 s por consulta (lento); score medio 0.464 (bajo)

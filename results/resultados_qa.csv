@@ -1,0 +1,11 @@
+Pregunta,Clase,Respuesta obtenida,Respuesta esperada,Score,Correcta,F1,Tiempo (s),Longitud span,Observación
+¿Quién propuso el modelo relacional?,Dato puntual,Edgar Frank Codd,Edgar Frank Codd,0.9724,True,1.0,0.403,16,Correcta con alta confianza; span nítido
+¿En qué año fue propuesto el modelo relacional?,Dato puntual,1970,1970,0.9511,True,1.0,0.371,4,Correcta con alta confianza; span nítido
+¿Cuál es el lenguaje estándar para consultar bases de datos relacionales?,Dato puntual,SQL,SQL,0.8577,True,1.0,0.345,3,Correcta con alta confianza; span nítido
+¿Quién formuló el teorema CAP?,Dato puntual,Eric Brewer,Eric Brewer,0.8606,True,1.0,0.346,11,Correcta con alta confianza; span nítido
+¿Qué garantiza la clave foránea?,Enumeración,integridad referencial,la integridad referencial,0.7907,True,0.8,0.348,22,Correcta con alta confianza; span nítido
+¿Cuáles son las propiedades ACID?,Enumeración,"atomicidad, consistencia, aislamiento y durabilidad","atomicidad, consistencia, aislamiento y durabilidad",0.7814,True,1.0,0.337,51,Correcta con alta confianza; span nítido
+¿Qué estructura utilizan normalmente los índices?,Enumeración,árboles B+,árboles B+,0.5282,True,1.0,0.343,10,Correcta con confianza media; el modelo duda del límite del span
+¿Qué asegura la atomicidad?,Definición,una transacción se ejecute completa o no se ejecute en absoluto,que una transacción se ejecute completa o no se ejecute en absoluto,0.4289,True,0.9565,0.34,63,Correcta con confianza media; el modelo duda del límite del span
+¿Qué exige la tercera forma normal?,Definición,todo atributo no clave dependa únicamente de la clave primaria,que todo atributo no clave dependa únicamente de la clave primaria,0.4326,True,0.9524,0.338,62,Correcta con confianza media; el modelo duda del límite del span
+¿Qué sacrifican las bases de datos NoSQL para obtener escalabilidad horizontal?,Definición,consistencia inmediata,parte de la consistencia inmediata,0.596,True,0.5714,0.349,22,Correcta con confianza media; el modelo duda del límite del span

@@ -1,0 +1,11 @@
+Pregunta,Respuesta,Esperado,Score,Similitud,Correcta,F1,Abstenido,Correcta efectiva,Fragmento,Tiempo total (s)
+¿Cuál es el objeto del Reglamento de la Gestión Académ…,velar por la aplicación de las disposiciones g,normar y desarrollar las disposiciones g,0.0041,0.8055,False,0.5217,True,False,38,0.3341
+¿Cuál es el puntaje mínimo de selección en la prueba d…,cuarenta y nueve,cincuenta puntos,0.0049,0.7415,False,0.0,True,False,105,0.3704
+¿Sobre qué escala se califica la prueba de Conocimient…,seis punto noventa y cuatro,cero (0) a cien puntos (100),0.0003,0.6606,False,0.0,True,False,282,0.348
+¿Qué Coeficiente de Unidades de Mérito deben alcanzar …,7.0,7.0,0.0069,0.7134,True,1.0,True,False,72,0.376
+¿Qué significa PERA?,Programa Especial de Refuerzo Académico,Programa Especial de Refuerzo Académico,0.2228,0.3835,True,1.0,False,True,72,0.3375
+¿En qué consiste el ingreso por excelencia académica?,Prórroga de la Calidad de Egresado,eximir de la prueba de conocimiento gene,0.0007,0.6194,False,0.4615,True,False,323,0.3517
+¿Qué es un estudiante regular?,el estudiante que ha mantenido inscripción de ,ha mantenido inscripción de Unidades de ,0.0155,0.5718,False,0.6667,True,False,159,0.329
+¿Qué debe presentar el estudiante si no cuenta con el …,dos copias impresas y una copia grabada en un ,Número de Pago Electrónico,0.0056,0.7412,False,0.0,True,False,363,0.3437
+¿Qué ejes transversales incorpora el Reglamento?,"ética, la transparencia, la equidad y el medio","la ética, la transparencia, la equidad y",0.1706,0.5891,True,0.9474,False,True,7,0.3502
+¿Quién aprueba la modificación de los programas de est…,Junta Directiva,la Junta Directiva,0.1264,0.6129,True,0.8,False,True,194,0.4181
