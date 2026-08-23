@@ -1,6 +1,6 @@
 """
 Funciones reutilizables del Laboratorio No. 2 — Question Answering con Transformers
-Universidad de El Salvador — Curso de Especialización en PLN
+Universidad de El Salvador — Curso de Especialización
 
 Este módulo concentra la lógica que se reutiliza a lo largo de todo el notebook:
 extracción de texto de PDF, fragmentación (chunking) con y sin solapamiento,
@@ -101,7 +101,8 @@ def extraer_texto_pdf(
         # Longitud mínima de 25 caracteres: evita descartar líneas de contenido
         # legítimamente repetidas y cortas como "CAPITULO I" o "Reglamento".
         plantillas = {
-            clave for clave, veces in presencia.items()
+            clave
+            for clave, veces in presencia.items()
             if veces >= minimo and len(clave) >= 25
         }
         informe["plantillas_detectadas"] = sorted(plantillas)
@@ -146,7 +147,8 @@ def medir_ruido_residual(texto: str, minimo_palabras: int = 4) -> dict:
     mayúsculas que aparecen incrustados entre texto en minúsculas.
     """
     patron = re.compile(
-        r"[a-záéíóúüñ]\s*-?\s*((?:[A-ZÁÉÍÓÚÜÑ][A-ZÁÉÍÓÚÜÑ.,:0-9-]*\s+){%d,})" % (minimo_palabras - 1)
+        r"[a-záéíóúüñ]\s*-?\s*((?:[A-ZÁÉÍÓÚÜÑ][A-ZÁÉÍÓÚÜÑ.,:0-9-]*\s+){%d,})"
+        % (minimo_palabras - 1)
     )
     coincidencias = [m.group(1).strip() for m in patron.finditer(texto)]
     caracteres_ruido = sum(len(c) for c in coincidencias)
@@ -171,7 +173,7 @@ def limpiar_texto(texto: str) -> str:
     # 1. Reunir palabras cortadas por guion al final de línea
     texto = re.sub(r"-\s*\n\s*", "", texto)
     # 2. Convertir saltos simples en espacios, preservando el doble salto (párrafo)
-    texto = re.sub(r"\n{2,}", "¶", texto)      # marcador temporal de párrafo
+    texto = re.sub(r"\n{2,}", "¶", texto)  # marcador temporal de párrafo
     texto = re.sub(r"\s*\n\s*", " ", texto)
     texto = texto.replace("¶", "\n\n")
     # 3. Colapsar espacios repetidos
@@ -291,7 +293,9 @@ def reparar_espacios_intrapalabra(
 
         while indice + 2 < len(piezas):
             actual, separador, siguiente = (
-                piezas[indice], piezas[indice + 1], piezas[indice + 2]
+                piezas[indice],
+                piezas[indice + 1],
+                piezas[indice + 2],
             )
             izquierda = IZQUIERDA.match(actual) if separador == " " else None
             derecha = DERECHA.match(siguiente) if izquierda else None
@@ -302,7 +306,9 @@ def reparar_espacios_intrapalabra(
                 if debe_unir(nucleo_a, nucleo_b, sufijo):
                     # Fusiona y vuelve a evaluar en la misma posición, lo que
                     # permite recomponer palabras partidas en tres o más piezas.
-                    piezas[indice:indice + 3] = [prefijo + nucleo_a + nucleo_b + sufijo]
+                    piezas[indice : indice + 3] = [
+                        prefijo + nucleo_a + nucleo_b + sufijo
+                    ]
                     uniones_pasada += 1
                     continue
             indice += 2
@@ -343,7 +349,7 @@ def dividir_texto(texto: str, tamano: int = 500) -> list[str]:
     """
     if tamano <= 0:
         raise ValueError("tamano debe ser mayor que 0")
-    return [texto[i:i + tamano] for i in range(0, len(texto), tamano)]
+    return [texto[i : i + tamano] for i in range(0, len(texto), tamano)]
 
 
 def dividir_con_solapamiento(
@@ -371,7 +377,7 @@ def dividir_con_solapamiento(
     paso = tamano - solapamiento
     fragmentos = []
     for inicio in range(0, len(texto), paso):
-        fragmento = texto[inicio:inicio + tamano]
+        fragmento = texto[inicio : inicio + tamano]
         if fragmento.strip():
             fragmentos.append(fragmento)
         if inicio + tamano >= len(texto):
@@ -385,7 +391,9 @@ def estadisticas_fragmentos(fragmentos: list[str]) -> dict:
     total_caracteres = sum(longitudes)
     return {
         "Fragmentos": len(fragmentos),
-        "Longitud media": round(sum(longitudes) / len(longitudes), 1) if fragmentos else 0,
+        "Longitud media": (
+            round(sum(longitudes) / len(longitudes), 1) if fragmentos else 0
+        ),
         "Longitud mínima": min(longitudes) if fragmentos else 0,
         "Longitud máxima": max(longitudes) if fragmentos else 0,
         "Caracteres totales": total_caracteres,
@@ -430,10 +438,14 @@ def responder_sobre_fragmentos(
         }
         for indice, salida in enumerate(salidas)
     ]
-    return pd.DataFrame(filas).sort_values("Score", ascending=False).reset_index(drop=True)
+    return (
+        pd.DataFrame(filas).sort_values("Score", ascending=False).reset_index(drop=True)
+    )
 
 
-def mejor_respuesta(qa_pipeline, pregunta: str, fragmentos: list[str], lote: int = 8) -> dict:
+def mejor_respuesta(
+    qa_pipeline, pregunta: str, fragmentos: list[str], lote: int = 8
+) -> dict:
     """Devuelve la respuesta de mayor score entre todos los fragmentos.
 
     Incluye el tiempo total, necesario para las comparaciones de la rúbrica.
@@ -541,15 +553,18 @@ def dividir_por_articulo(texto: str, tamano_maximo: int = 1400) -> list[dict]:
 
     # Texto anterior al primer artículo (considerandos, encabezamiento)
     if coincidencias[0].start() > 200:
-        preambulo = texto[:coincidencias[0].start()].strip()
+        preambulo = texto[: coincidencias[0].start()].strip()
         for trozo in dividir_texto(preambulo, tamano_maximo):
             if trozo.strip():
                 fragmentos.append({"texto": trozo.strip(), "articulo": "preámbulo"})
 
     for orden, coincidencia in enumerate(coincidencias):
         inicio = coincidencia.start()
-        fin = (coincidencias[orden + 1].start()
-               if orden + 1 < len(coincidencias) else len(texto))
+        fin = (
+            coincidencias[orden + 1].start()
+            if orden + 1 < len(coincidencias)
+            else len(texto)
+        )
         cuerpo = texto[inicio:fin].strip()
         if not cuerpo:
             continue
@@ -580,10 +595,12 @@ def resumen_evaluacion(tabla: pd.DataFrame, columna_correcta: str = "Correcta") 
         "Score medio": round(float(tabla["Score"].mean()), 4) if total else 0.0,
         "Score medio (correctas)": (
             round(float(tabla.loc[tabla[columna_correcta], "Score"].mean()), 4)
-            if correctas else 0.0
+            if correctas
+            else 0.0
         ),
         "Score medio (incorrectas)": (
             round(float(tabla.loc[~tabla[columna_correcta], "Score"].mean()), 4)
-            if total - correctas else 0.0
+            if total - correctas
+            else 0.0
         ),
     }

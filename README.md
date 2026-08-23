@@ -6,20 +6,12 @@ una base vectorial FAISS.
 
 ## Datos generales
 
-| | |
-|---|---|
-| **Universidad** | Universidad de El Salvador |
-| **Facultad** | Facultad de Ingeniería y Arquitectura |
-| **Escuela** | Escuela de Ingeniería de Sistemas Informáticos |
-| **Curso** | `[NOMBRE DEL CURSO]` — Procesamiento de Lenguaje Natural |
-| **Estudiante** | `[TU NOMBRE COMPLETO]` (`[CARNÉ]`) |
-| **Modalidad** | Individual |
-| **Docente** | `[NOMBRE DEL DOCENTE]` |
-| **Fecha** | `[FECHA DE ENTREGA]` |
-
-> Sustituye los cuatro campos entre corchetes aquí, en la portada del notebook (primera
-> celda) y en la cabecera de `docs/informe.md`. Luego regenera el PDF con el comando de la
-> sección *Informe técnico*.
+|                 |                                                |
+| --------------- | ---------------------------------------------- |
+| **Universidad** | Universidad de El Salvador                     |
+| **Facultad**    | Facultad de Ingeniería y Arquitectura          |
+| **Escuela**     | Escuela de Ingeniería de Sistemas Informáticos |
+| **Estudiante**  | Pedro Juan Pablo Urquilla Ruiz - UR04002       |
 
 ## Objetivo
 
@@ -32,41 +24,41 @@ lenguaje natural **citando el documento y el artículo** de procedencia de cada 
 El notebook recorre diez bloques, cada uno de los cuales resuelve una limitación **medida**
 del anterior:
 
-| Bloque | Contenido |
-|---|---|
-| 0 | Verificación del entorno y disponibilidad de los modelos en el Hub |
-| 1 | Fundamentos de QA y Transformers, con evidencia ejecutable |
-| 2 | QA manual a partir de los *logits* y validación cruzada contra el `pipeline` |
-| 3 | Contexto propio de 296 palabras y diez preguntas |
-| 4 | Análisis del score, `top_k`, preguntas sin respuesta y umbral de abstención |
-| 5 | Comparación de cuatro modelos QA sobre tres contextos distintos |
-| 6 | Documentos extensos: chunking, overlap y tamaño de fragmento |
-| 7 | Sistema RAG: embeddings, FAISS, búsqueda semántica y Top-K |
-| 8 | Proyecto final: asistente de normativa UES con cita de la fuente |
-| 9 | Siete experimentos adicionales y configuración optimizada |
-| 10 | Conclusiones consolidadas |
+| Bloque | Contenido                                                                    |
+| ------ | ---------------------------------------------------------------------------- |
+| 0      | Verificación del entorno y disponibilidad de los modelos en el Hub           |
+| 1      | Fundamentos de QA y Transformers, con evidencia ejecutable                   |
+| 2      | QA manual a partir de los *logits* y validación cruzada contra el `pipeline` |
+| 3      | Contexto propio de 296 palabras y diez preguntas                             |
+| 4      | Análisis del score, `top_k`, preguntas sin respuesta y umbral de abstención  |
+| 5      | Comparación de cuatro modelos QA sobre tres contextos distintos              |
+| 6      | Documentos extensos: chunking, overlap y tamaño de fragmento                 |
+| 7      | Sistema RAG: embeddings, FAISS, búsqueda semántica y Top-K                   |
+| 8      | Proyecto final: asistente de normativa UES con cita de la fuente             |
+| 9      | Siete experimentos adicionales y configuración optimizada                    |
+| 10     | Conclusiones consolidadas                                                    |
 
 ## Documentos utilizados
 
-| Documento | Páginas | Caracteres |
-|---|---|---|
-| Reglamento General de Procesos de Graduación de la UES | 5 | 19 560 |
-| Reglamento General de la Ley Orgánica de la UES | 22 | 89 417 |
-| Reglamento de la Gestión Académico-Administrativa de la UES | 46 | 179 572 |
-| Artículo "Aprendizaje profundo" de Wikipedia en español | — | 7 318 |
+| Documento                                                   | Páginas | Caracteres |
+| ----------------------------------------------------------- | ------- | ---------- |
+| Reglamento General de Procesos de Graduación de la UES      | 5       | 19 560     |
+| Reglamento General de la Ley Orgánica de la UES             | 22      | 89 417     |
+| Reglamento de la Gestión Académico-Administrativa de la UES | 46      | 179 572    |
+| Artículo "Aprendizaje profundo" de Wikipedia en español     | —       | 7 318      |
 
 Fuentes y enlaces en [`data/README.md`](data/README.md).
 
 ## Modelos utilizados
 
-| Tipo | Modelo | Uso |
-|---|---|---|
-| QA | `MMG/bert-base-spanish-wwm-cased-finetuned-squad2-es` | **Seleccionado** (100 % exactitud) |
-| QA | `mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es` | Comparación |
-| QA | `MMG/bert-base-spanish-wwm-cased-finetuned-sqac` | Comparación |
-| QA | `mrm8488/distill-bert-base-spanish-wwm-cased-finetuned-spa-squad2-es` | Comparación |
-| Embeddings | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` | RAG (línea base) |
-| Embeddings | `sentence-transformers/distiluse-base-multilingual-cased-v1` | **Seleccionado** para el asistente v2 |
+| Tipo       | Modelo                                                                | Uso                                   |
+| ---------- | --------------------------------------------------------------------- | ------------------------------------- |
+| QA         | `MMG/bert-base-spanish-wwm-cased-finetuned-squad2-es`                 | **Seleccionado** (100 % exactitud)    |
+| QA         | `mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es`         | Comparación                           |
+| QA         | `MMG/bert-base-spanish-wwm-cased-finetuned-sqac`                      | Comparación                           |
+| QA         | `mrm8488/distill-bert-base-spanish-wwm-cased-finetuned-spa-squad2-es` | Comparación                           |
+| Embeddings | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`         | RAG (línea base)                      |
+| Embeddings | `sentence-transformers/distiluse-base-multilingual-cased-v1`          | **Seleccionado** para el asistente v2 |
 
 Los pesos **no** están en el repositorio: se descargan de Hugging Face al ejecutar el
 notebook (≈ 2 GB en `~/.cache/huggingface`).
@@ -116,33 +108,33 @@ LaboratorioML/
 
 Sobre contextos que caben en la ventana del modelo:
 
-| Etapa | Exactitud | F1 medio | Observación |
-|---|---|---|---|
-| Contexto propio (10 preguntas) | 100,0 % | 0,928 | Score medio 0,72 |
-| Mejor modelo QA (17 preguntas, 3 contextos) | 100,0 % | 0,926 | BETO-SQuAD2 (MMG) |
+| Etapa                                       | Exactitud | F1 medio | Observación       |
+| ------------------------------------------- | --------- | -------- | ----------------- |
+| Contexto propio (10 preguntas)              | 100,0 %   | 0,928    | Score medio 0,72  |
+| Mejor modelo QA (17 preguntas, 3 contextos) | 100,0 %   | 0,926    | BETO-SQuAD2 (MMG) |
 
 Sobre el documento de 5 páginas (10 preguntas):
 
-| Estrategia | Exactitud | F1 medio | Tiempo/pregunta |
-|---|---|---|---|
-| Documento completo al pipeline (ventaneo interno) | **90,0 %** | 0,811 | 4,44 s |
-| Chunking explícito sin overlap | 80,0 % | 0,693 | 4,07 s |
-| Chunking explícito con overlap 100 | **90,0 %** | 0,860 | 5,10 s |
+| Estrategia                                        | Exactitud  | F1 medio | Tiempo/pregunta |
+| ------------------------------------------------- | ---------- | -------- | --------------- |
+| Documento completo al pipeline (ventaneo interno) | **90,0 %** | 0,811    | 4,44 s          |
+| Chunking explícito sin overlap                    | 80,0 %     | 0,693    | 4,07 s          |
+| Chunking explícito con overlap 100                | **90,0 %** | 0,860    | 5,10 s          |
 
 Sobre el documento de 46 páginas (10 preguntas):
 
-| Enfoque | Inferencias/pregunta | Exactitud | F1 medio | Tiempo/pregunta |
-|---|---|---|---|---|
-| Chunking exhaustivo | 450 | 60,0 % | 0,514 | 45,0 s |
-| RAG con FAISS, K=3 | 3 | 40,0 % | 0,540 | 0,36 s |
-| RAG con FAISS, K=5 | 5 | 50,0 % | 0,620 | 0,56 s |
+| Enfoque             | Inferencias/pregunta | Exactitud | F1 medio | Tiempo/pregunta |
+| ------------------- | -------------------- | --------- | -------- | --------------- |
+| Chunking exhaustivo | 450                  | 60,0 %    | 0,514    | 45,0 s          |
+| RAG con FAISS, K=3  | 3                    | 40,0 %    | 0,540    | 0,36 s          |
+| RAG con FAISS, K=5  | 5                    | 50,0 %    | 0,620    | 0,56 s          |
 
 Sobre el corpus completo de 3 reglamentos (12 preguntas):
 
-| Versión del asistente | Fragmentos | Exactitud | F1 medio | Cita correcta |
-|---|---|---|---|---|
-| v1: longitud fija, K=5, MiniLM | 722 | 58,3 % | 0,613 | 50,0 % |
-| **v2: por artículo, K=5, DistilUSE** | 501 | **66,7 %** | **0,662** | **83,3 %** |
+| Versión del asistente                | Fragmentos | Exactitud  | F1 medio  | Cita correcta |
+| ------------------------------------ | ---------- | ---------- | --------- | ------------- |
+| v1: longitud fija, K=5, MiniLM       | 722        | 58,3 %     | 0,613     | 50,0 %        |
+| **v2: por artículo, K=5, DistilUSE** | 501        | **66,7 %** | **0,662** | **83,3 %**    |
 
 **RAG frente a chunking exhaustivo:** 150× menos inferencias de QA por pregunta
 (450 → 3) y 126× menos tiempo (45,0 s → 0,36 s).
@@ -208,6 +200,3 @@ pandoc informe.md -o informe.pdf --pdf-engine=xelatex \
   --resource-path=.:..:../results/graficos
 ```
 
-## Enlace al notebook
-
-`[URL DIRECTA AL .ipynb EN GITHUB]`
